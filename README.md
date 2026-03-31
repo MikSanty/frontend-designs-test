@@ -29,9 +29,9 @@ It is built with **Next.js 16**, **React 19**, and **Tailwind CSS 4**, and showc
 ### Installation
 
 ```bash
-git clone https://github.com/MikSanty/frontend-designs-test.git
-cd frontend-designs-test
-npm install
+git clone https://github.com/MikSanty/atelier-voss.git
+cd atelier-voss
+npm ci
 ```
 
 ### Development
